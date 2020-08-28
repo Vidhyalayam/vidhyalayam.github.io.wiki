@@ -1,6 +1,6 @@
 
 | Standard   | Second Header | Status |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | 1  | Aeon Vadakkan and Aneesh Joshi  | WIP|
 | 2  | Advait M Pai  | WIP |
 | 3  | Deepthi P Joju  | WIP |
